@@ -58,7 +58,7 @@ Sal häi dat oojt móóken?
 Sal 't läip seer daun?
 Sal 't fandóóeğ reegen?
 Sast duu höör helpen?
-Ik dee wünskern dat duu hir wast.
+Ik dee wünskern duu wast hir.
 Fraaulüü prootent geern.
 Wult duu näit sitten góón?
 Willent jii näit sitten góón?
@@ -1050,7 +1050,7 @@ Dat was höör lütje süster, däi höör spöölrêev kötmóókt het.
 Dat was bloot wat, wat ik in 'n bladje leesen heb.
 Dat was fööl läiper as wii 's anfangs dochent.
 Dat was näit recht kold, man 't was altiid nat.
-Dat was düüdelk dat Tom Mary tuutjen wul.
+Dat was düüdelk, dat Tom Mary tuutjen wul.
 Dat was oopensichtelk, dat Tom Mary tuutjen wul.
 Dat was dum fan hum, höör anbod of t' leenen.
 Dat was bedurelk, dat 't güster reegende.
@@ -1091,7 +1091,7 @@ Dat is näit legóól, sük wiel däären as huusdäären t' hollen.
 Dat is oopensichtelk, dat säi sük näit föör us interessäärt.
 Dat is disser punkt wor sük us mäinens skäident.
 Us mäinens góónt net akróót in disser punkt uutnanner.
-Dat is hir läip dunker. Ik kan häilundal niks säin.
+Dat is hir läip düüster. Ik kan häilundal niks säin.
 Dat is unhoffelk, wel nóó siin inkoomen t' fróógen.
 As kind dee Tom geern soo, as spöölde häi slağtüüğ, indeem häi mit däi fingers up d' köökentóóvel slooğ. Siin fóóder geful dat häil näit.
 'N eerdachtiğ planeet, wor kundiisjes up heerskern söölent, däi leevend soo, as wii dat kennent, möögelk móóken kunnent, is fiifhunnert lüchtjoer fan d' êer undfeert unddekt worden.
@@ -1175,7 +1175,7 @@ Nóó wat menüüten fan 't gesprek mit Tom was klor dat siin Fransk näit dat b
 "Groot weesen maut heerelk weesen." - "Mäinst duu? Soo heerelk is 't äinliik näit. Man stöt't altiid mit kop teegen d' böön."
 Wii hebbent us up Fransk unnerhollen, um dat wii dochent, dat däi lüü um us tau us dan näit ferstunnent.
 Däi klööer gröyn word't fóók mit geld un däi finansweerld assoosjäärt, um dat in fööl lâan banknooten gröyn bünt.
-Ik kan d'r kiin sin in säin, dat ik meer inkumststüer as duu betóólen maut, alwoo duu meer ferdäinst as ik.
+Ik kan d'r kiin sin in säin, dat ik meer inkoomensstüer as duu betóólen maut, alwoo duu meer ferdäinst as ik.
 Doo man dóógelk fiif engelskwokóóbels leert, kan man in äin joer 1825 un in hunnert joer 182 620 wokóóbels leeren.
 Fäär fan miin läiefst wiinachtsläiden bünt "Stiel Nacht", "Joy to the World", "The First Noel" un "Away in the Manger".
 As jööğdelk un jueng grootwuesen keerl was Tom 'n partylööew; man nuu fört häi 'n rüstiğ leevend mit siin frâau Marió un siin kinner.
@@ -1903,8 +1903,8 @@ Tom leende sük tau 't aautofenster uut un drükde up däi knôop fan d' spreeka
 Tom is klöörblind; düs kun häi näit säin of Marió 'n gröyn kläid drooğ of 'n rood.
 Tom stapde tau d' bóólje uut un drööğde sük mit dat näej handdauk of, dat Marió hum skunken haar.
 Tom kun dat häil näit lööven, dat häi jüüst mit äien fan däi môojst wichter up d' skaul uutgung.
-In däi anfangstiid fan siin ferkeeren mit Marió, was säi Tom siin enkeld gedâank.
-Tom kun in däi anfangsfóóes fan höör ferkeeren an niks anners as Marió denken.
+In däi anfangstiid fan siin betrekken mit Marió, was säi Tom siin enkeld gedâank.
+Tom kun in däi anfangsfóóes fan höör mäinsóóem betrekken an niks anners as Marió denken.
 Tom reep Mary an un beed'de höör, sük mit hum tau 'n drink in däi bar teegen siin büro t' dräepen.
 Dat begriipen fan d' teegenwordiğkaid is sünner 'n gâaud begrip fan 't ferleeden unmöögelk.
 Sünner 'n gaud ferstennis fan 't ferleeden is 't unmöögelk, däi teegenwordiğkaid t' ferstóón.
@@ -2210,7 +2210,7 @@ Tom un Marió beklóógent sük d'r fóók oover, dat säi noojt sünner däi ki
 Tom un Marió hebbent um däi twintiğ kinner, man bünt sük oover däi genâau tóól näit seeker.
 Tom un Marió hebbent twei kinner adoptäärt, däi höör ollen bii 'n sülstmoordattendóód um 't leevend kwamment.
 Däi prooven wurdent fan tweihunnert medsiinsk instituuten in d' häiel weerld t'sóómendróógen.
-Däi skendaarms kunnent näit ermiddeln, wekker fan däi twennels dat ferbreeken begóón het.
+Däi politsai kun näit ermiddeln, wekker fan däi twennels dat ferbreeken begóón het.
 Dat gefordelkst, wat Tom insent wóógen wul, was 't, 'n feniinslâang t' hollen.
 Däi bibliotäik diecht bii miin huus het nuu um 'n etókörten bloot noch up drei dóóeğ in d' wêek oopen.
 Um 'n swoer spróókfeeler was dat föör däi köönenk häil stur, räiden t' hollen.
@@ -2622,7 +2622,7 @@ Tom proot't altiid soo sâacht, dat ik hóóst näit ferstóón kan, wat häi s�
 Tom dee bekennen, dat dat um siin nóólessiğkaid tau dat melöör koomen was.
 Disser ord fan musik is föör ollerder minsken stur t' begriipen.
 Dit bauk is in 'n Engelsk skreeven, wat soo makkelk is, dat sülst begünners dat ferstóón köönent.
-Säi haarent beslooten, däi hochtiid t' ferskuuven, bit höör brör weer uut 't buutenland t'rüeğkoomen sul.
+Säi haarent beslooten, däi hochtiid t' ferskuuven, bit höör brör weer uut buutenland t'rüeğkoomen sul.
 Dat gift grund tau d' annóóem, dat Tom däi persoon is, däi Mary höör aarmband stoolen het.
 Däi mester truk dat tseedelke in un las 't in d' häiel klâas fööer.
 Däi politikker haar kleeverğ fingers un fiif prosent fan elker kuntrakt landent in siin taaske.
@@ -2676,7 +2676,7 @@ Ik heb däi bericht meerder móólen prüüft. Ik denk düs näit, dat d'r feele
 Ik kan mii näit föörstellen, dat sükker winkels up 'n wies fräej mâarkt föörheerskern deedent.
 Ik kan näit lööven, dat 'n keerl as Tom mit soo 'n môoj frâau as Marió traaut was.
 Ik heb miin bóós in Boston anraupen, un däi het säeğt, ik kun noch 'n wêek in Chicago bliiven.
-Ik frooğ Tom, woo fööl häi mäinde, dat 't kösten sul, dat huus fan wel striiken t' lóóten.
+Ik frooğ Tom, woo fööl häi mäinde, dat dat kösten sul, dat huus fan wel striiken t' lóóten.
 Dat spit't mii, dat ik soo 'n lâang bräif skreev. Ik haar kiin tiid, 'n köert t' skriiven.
 Woo fööl tiid un energii widmernt Jii projekten, föör däi Jii kiin geld kriigent?
 Woo lâang wult duu d'r noch oover jööseln? Duu kaast dat ferleeden näit annern.
@@ -2741,7 +2741,7 @@ Tom gaf tau, dat häi däi kâauk näit anröögt haar, däi siin fründin hum b
 Um in "Toms Tawêern" 'n tóóvel t' kriigen, maut man weeken föördeem reserwäären lóóten.
 Däi intree köst't 30 duller (fräj föör kinner unner tain joer). Parkplatsen stóónt umsünst t' beskikken.
 Lüü, däi góóbels of stóóvkes bruukent, denkent fóók, dat däi, däi dat näit daunt, untsiwiilisäärt bünt.
-Disser föögels baauent höör nüsten 's sömmers un fläigent 's winters in d' süüd.
+Disser föögels baauent höör nüsten 's sömmers un fläigent 's winters in 't süüd.
 Höör probleemen hebbent s' wal noch näit löest, man t'minst beprootent s' dissent.
 Däi weğ, däi oover d' baarğ gaajt, was äeng, un d'r tau noch läip stail.
 Miin ollen möögent miin fründ näit, um dat häi aarbaidslös is.
@@ -4193,7 +4193,7 @@ Dat het güster näit alleniğ heeviğ stöörmt, man ook düğtiğ reegent.
 Däi näitwerbóóel kummunikóósjoon is net soo wichtiğ as dat, wat dóódelk säeğt word't.
 Knap het 'n löögen diin mund ferlóóten, fertelst duu al däi tauken.
 Miin süster, 'n stuudentske, het bii d' räidwedstriid wunnen.
-Miin ollen möögent miin fründin näit. Säi säegent, dat säi man up 't geld uut is.
+Miin ollen möögent miin fründin näit. Säi säegent, dat säi bloot up 't geld uut is.
 Miin mauder säeğt, dat ik, doo skaul is, bit tain üer up bäer weesen maut.
 Miin bäep löpt gaauer as ik un spöölt ook beeter tennis.
 Miin besfóóer sal däi biibel tain móól leesen hebben, doo häi hum noch insent lest.
@@ -4674,7 +4674,7 @@ Ik heb al 'n hâalf fläes wiin drunken, wiilst ik up dii wacht'de.
 Ik bün midlerwîil twintiğ un wäit noch altiid näit, wat ik mit miin leevend anfangen sal.
 Ik sal dii miin bauk läinen, doo duu beloovst, niks d'r in t' skriiven.
 Ik fróóğ mii, of 'n minsk mit man twei stüen slóóp pro nacht uutkoomen kan.
-Kunnent Jii mii fiilicht säegen, of 't hir diecht bii 'n postamt gift?
+Kunnent Jii mii fiilicht säegen, of 't hir in d' nóóet 'n postamt gift?
 Doo ik doch bloot d'r achter kwam, woo ik meer lüü up miin websiid kriigen dau.
 Ik gung nóó Sendai un kwam biitiids weeruem, sünner d'r oover nacht t' bliiven.
 Ik heerinner mii an däi föörfal soo düüdelk, as wen häi eerst güster geböört was.
@@ -6106,7 +6106,7 @@ Tom stun up 'n ferlóóten bóónhof alleniğ unner 'n grôot kloek.
 Tom säeğt, dat häi un Marió fóók mitnanner skóók spöölt hebbent.
 Tom säeğt, dat häi näit seeker is, of häi dat skiren kan, man häi sal 't fersöyken.
 Tom see, dat häi mii daartiğ duller gaf, doo ik d'r föör 'n reegenwurm at.
-Tom see, dat häi niks ferkeert móókt haar un dat 't näit siin sküld was.
+Tom see, dat häi niks ferkeert móókt haar un dat dat näit siin sküld was.
 Tom mäinde, dat häi dat mit wat hüelp al henkriigen dee.
 Tom mäinde, dat, wat häi bruukde, föör 300 duller t' kriigen.
 Tom mäinde, dat häi dat, wat häi bruukde, föör 300 duller wal kriigen kun.
@@ -6355,8 +6355,8 @@ Ik heb höört, dat Tom fannóómiddağ mit us tennis spöölt.
 Ik heb gâaud gruen t' lööven, dat häi an dat ferbreeken unskülliğ is.
 Ik haar dat wal näit fööer, man doo duu dat wult, kan ik 't geern daun.
 Ik stelde fast, dat höör dat löesen fan dit probleem stur ful.
-Dat beklemt, mii dat ik 'n büelt sóóken t' daun heb.
-Ik föyl mii benaaut, um dat ik fööl dingen t' besörgen heb.
+Dat bedrükt mii, dat ik 'n büelt sóóken t' erleedigen heb.
+Ik föyl mii benaaut, um dat ik fööl dingen t' erleedigen heb.
 Ik wil näit, dat duu denkst, dat ik näit blîid mit diin undskäiden bün.
 Ik begriip näit, wat Jii an katäikers soo interessant finnent.
 Ik begriip näit, wat jii an katäikers soo interessant finnent.
@@ -6851,7 +6851,7 @@ Alwoo däi föörslağ 'n gâaud idee t' weesen leet, deedent säi hum ofleenen.
 Däi skriivwîis fan âal rood unnerstreeken woorden sul ooverprüüft worden.
 Döör d' taifuun is dat ferbinnen nóó d' fastwal ofbrooken.
 'N häil gaud lóótend prins dee 'n buutengewôon môoj prinsesske dräepen.
-'N erfolğrîik bedriif grunt up 'n akróót finansmanagement.
+'N erfolğrîik bedriif grünt up 'n akróót finansmanagement.
 'N fäärjorelk tauwaas fan 1,2 % bedüd't 'n jorelk tauwaasróóet fan 4,8 %.
 Fööer d' bóónhof bünt fööl fiitsen weerrechtelk ofstelt.
 'N helikopter is kumpóóbel, loodrecht t' starten un t' lannen.
@@ -7121,7 +7121,7 @@ Säi hul 'n wunnerboer anspróóek bii 't hochtiidsundfangst fan höör fründ.
 Up däi fan däi reporter unferwacht't stelt fróóeğ leet säi róódlös.
 Säi bekeek 'n poer kläär un weelde dat dürst uut.
 Säi wus, dat häi trüriğ was, man säi kun däi grund d'r föör näit uutmóóken.
-Säi foot ennelk höör maud un beed'de hum um meer geld.
+Säi foot ennelk höör maud un bad hum um meer geld.
 Säi leet ofsichtelk höör taaskendauk faalen, um siin upmaarksóómkaid t' erreegen.
 Säi het kiin früen of ferwanten, däi sük um höör kümmern kunnent.
 Säi betóólde sünner dwingend grund föör däi unnerrichtsstünnen fan höör dochter.
@@ -7314,7 +7314,7 @@ Zjenii is tau äin prosent ingeeven un tau neegenunneegentiğ prosent feruutgó�
 'N zjenii bestaajt uut äin prosent inspiróósjoon un 99 prosent swäit.
 Up miin skaul gaf dat man Fransk as frömdtóól.
 Up miin skaul wur bloot Fransk as frömdtóól unnerricht't.
-Buutenlandsk anläegers trukkent höör geld uut d' Feräint Stóóten t'rüeğ.
+Buutenlandsk anläegers trukkent höör geld uut Feräint Stóóten t'rüeğ.
 Mii móókt niks meer spóós, as mii mit hum t' unnerhollen.
 Spit't mii! Kunnent Jii wal 'n footo fan miin früen un mii móóken?
 Spit't mii! Wassent Jii wal soo frünnelk, 'n footo fan miin früen un mii t' móóken?
@@ -9641,7 +9641,7 @@ Tom is häil seeker beräid, âals wat nöödiğ is t' daun.
 Ik bün häil gaud in matemóótik, man infinitesimóólreeken is mii t' hooğ.
 Ik heb bii d' origami twei linker hâan.
 Ik lóót 't dit móól döörgóón, man säi tau, dat 't näit weer föörkumt.
-Dit móól drük ik 'n ôoğ diecht, man säi tau, dat 't näit noch insent geböört.
+Dit móól drük ik 'n ôoğ diecht, man säi tau, dat dat näit noch insent geböört.
 Ik sal insent dat geskeft fan miin fóóder ooverneemen mauten.
 Däi grund sal ik in 't fîift kapittel fan dit bauk ferkloren.
 Ik ferwacht dii mörn, doo ik niks anners fan dii höör.
@@ -10295,7 +10295,7 @@ Enkeld insekten köönent däi klööer fan höör umgeeven anneemen.
 Dat snowboardfoern het wies fööl meer plesäär móókt, as ik ferwacht't haar.
 Snowboarden was in würrelkkaid fööl lüstiger, as ik ferwacht't haar.
 Um dat säi möej wassent, gungent s' eerder as n'rmóól up bäer.
-Sulst duu näit oover siin baldóódiğkaiden weğkiiken un hum fergeeven?
+Sulst duu näit oover siin unbedochthaid weğkiiken un hum fergeeven?
 Sust duu näit ooversäin, wat häi uutplappert het, un hum fergeeven?
 Säi gung nóó d' skaul tau, trots däi piin in höör rechter bäin.
 Säi was näit walhebbend nauğ, um höör hund mit fläisk t' fauern.
