@@ -1,8 +1,8 @@
 """Interactive validator for German/East Frisian sentence pairs.
 
-Each East Frisian sentence is read aloud automatically through the East
-Frisian TTS Hugging Face Space (the same endpoint the oostfraeisk.org website
-uses). Press [p] to repeat the audio, [m] to toggle the automatic playback
+Each East Frisian sentence is read aloud automatically through the OmniVoice
+Hugging Face Space (the same endpoint the oostfraeisk.org website uses). If
+OmniVoice is unavailable, the Piper voice of the East Frisian TTS Space is used. Press [p] to repeat the audio, [m] to toggle the automatic playback
 and [b] to go back to the previous sentence and undo its stored result.
 """
 
@@ -15,9 +15,13 @@ import threading
 import urllib.request
 
 # --- Text-to-speech (Hugging Face Space) configuration ---
-TTS_API_URL = "https://vanmoders114-east-frisian-tts.hf.space/gradio_api/call/predict"
-TTS_SPACE_ID = "VanModers114/East_Frisian_TTS"
-TTS_RUNTIME_URL = f"https://huggingface.co/api/spaces/{TTS_SPACE_ID}/runtime"
+OMNI_API_URL = "https://vanmoders114-east-frisian-tts-test.hf.space/gradio_api/call/speak"
+OMNI_SPACE_ID = "VanModers114/East-Frisian-TTS-Test"
+OMNI_VOICES = ("female", "male")
+OMNI_VOICE = OMNI_VOICES[0]
+OMNI_STYLE = "standard"
+PIPER_API_URL = "https://vanmoders114-east-frisian-tts.hf.space/gradio_api/call/predict"
+PIPER_SPACE_ID = "VanModers114/East_Frisian_TTS"
 TTS_TIMEOUT_SECONDS = 300
 
 # Playback speed. 1.0 = original tempo; lower values (e.g. 0.9) read slower.
@@ -207,10 +211,11 @@ def _tts_request(url, data=None, accept="application/json"):
     return urllib.request.Request(url, data=data, headers=headers)
 
 
-def _tts_ensure_running():
+def _tts_ensure_running(space_id):
     """Wake a sleeping Space before synthesizing (same flow as the website)."""
+    runtime_url = f"https://huggingface.co/api/spaces/{space_id}/runtime"
     try:
-        with urllib.request.urlopen(_tts_request(TTS_RUNTIME_URL), timeout=60) as response:
+        with urllib.request.urlopen(_tts_request(runtime_url), timeout=60) as response:
             stage = json.load(response).get("stage")
     except Exception as e:
         print(f"  TTS: runtime check failed ({e}); trying the Space anyway.")
@@ -218,7 +223,7 @@ def _tts_ensure_running():
     if stage == "RUNNING":
         return
     print(f"  TTS: Space is '{stage}', requesting restart...")
-    request = _tts_request(f"https://huggingface.co/api/spaces/{TTS_SPACE_ID}/restart")
+    request = _tts_request(f"https://huggingface.co/api/spaces/{space_id}/restart")
     request.get_method = lambda: "POST"
     try:
         urllib.request.urlopen(request, timeout=60).read()
@@ -233,20 +238,30 @@ def extract_json_from_event_stream(text):
 
 
 def fetch_tts_audio(text):
-    """Synthesize `text` via the Space and return the WAV bytes, or None."""
+    """Synthesize `text` with OmniVoice, falling back to Piper; return WAV bytes."""
     if not TTS_TOKEN:
         raise RuntimeError("No Hugging Face token configured for TTS.")
 
-    _tts_ensure_running()
+    try:
+        return _fetch_space_audio(OMNI_API_URL, OMNI_SPACE_ID,
+                                  [text, OMNI_VOICE, OMNI_STYLE])
+    except Exception as e:
+        print(f"  TTS: OmniVoice unavailable ({e}); using Piper.")
+    return _fetch_space_audio(PIPER_API_URL, PIPER_SPACE_ID, [text])
 
-    payload = json.dumps({"data": [text]}).encode("utf-8")
+
+def _fetch_space_audio(api_url, space_id, data):
+    """Call one Gradio Space endpoint and return its WAV bytes."""
+    _tts_ensure_running(space_id)
+
+    payload = json.dumps({"data": data}).encode("utf-8")
     with urllib.request.urlopen(
-            _tts_request(TTS_API_URL, data=payload), timeout=TTS_TIMEOUT_SECONDS) as response:
+            _tts_request(api_url, data=payload), timeout=TTS_TIMEOUT_SECONDS) as response:
         event_id = json.load(response).get("event_id")
     if not event_id:
         raise RuntimeError("The TTS Space did not return an event_id.")
 
-    request = _tts_request(f"{TTS_API_URL}/{event_id}", accept="text/event-stream")
+    request = _tts_request(f"{api_url}/{event_id}", accept="text/event-stream")
     with urllib.request.urlopen(request, timeout=TTS_TIMEOUT_SECONDS) as response:
         stream = response.read().decode("utf-8", errors="replace")
     if "event: error" in stream:
@@ -514,7 +529,7 @@ def show_and_speak(verified_count, total_lines, current_id, de_text, frs_text, c
 
 
 def run_translation_check(tsv_path, log_path, error_path):
-    global AUTO_READ
+    global AUTO_READ, OMNI_VOICE
     # Load all previously verified Tatoeba IDs into a set for O(1) lookups
     verified_ids = read_verified_indices(log_path)
 
@@ -543,12 +558,12 @@ def run_translation_check(tsv_path, log_path, error_path):
     print(f"Resuming at the first unverified sentence: "
           f"ID {rows[start_index][0] if start_index < total_rows else '-'}")
     if TTS_TOKEN:
-        print("Audio: East Frisian sentences are read aloud via the HF TTS Space")
+        print("Audio: East Frisian sentences are read aloud via OmniVoice (Piper fallback)")
     else:
         print("Audio: disabled (no Hugging Face token configured)")
     print("Commands: [y] = Correct, [n] = Incorrect, [p] = Play again, "
           "[m] = Mute/Unmute, [r] = Reload from Disk, "
-          "[b] = Back (undo previous), [exit] = Stop\n")
+          "[v] = Switch voice, [b] = Back (undo previous), [exit] = Stop\n")
 
     try:
         # Background synthesis cache, active only when a token is available.
@@ -589,7 +604,7 @@ def run_translation_check(tsv_path, log_path, error_path):
                 show_and_speak(count_verified(verified_ids, id_to_index), total_rows, current_id, de_text, frs_text, cache=cache)
 
                 while True:
-                    user_input = input("Valid? (y/n/p/m/r/b/exit): ").lower().strip()
+                    user_input = input("Valid? (y/n/p/m/v/r/b/exit): ").lower().strip()
 
                     if user_input == 'p':
                         speak(frs_text, cache=cache)
@@ -601,6 +616,17 @@ def run_translation_check(tsv_path, log_path, error_path):
                         print(f"Automatic playback: {state}\n")
                         if AUTO_READ:
                             speak(frs_text, cache=cache)
+                        continue
+
+                    if user_input == 'v':
+                        OMNI_VOICE = OMNI_VOICES[(OMNI_VOICES.index(OMNI_VOICE) + 1) % len(OMNI_VOICES)]
+                        print(f"Voice: {OMNI_VOICE}\n")
+                        if cache is not None:
+                            # Clips are cached per text only, so drop those made with the old voice.
+                            cache.stop()
+                            cache = TtsCache()
+                            cache.schedule(next_unverified_texts(rows, current_index, verified_ids, PREFETCH_AHEAD + 1))
+                        speak(frs_text, cache=cache)
                         continue
 
                     if user_input == 'r':
