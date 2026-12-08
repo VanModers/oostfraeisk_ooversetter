@@ -1,3 +1,4 @@
 ID 3549733 | DE: Maria hat Tom dabei erwischt, wie er in ihrem Tagebuch herumschnüffelte, um herauszufinden, ob sie sich noch mit jemand anderem traf. | FY: Marió het Tom d'r bii betrapt, as häi in höör dóóğbauk snüüsterde, um uut t' finnen, of säi sük noch mit wel anners dräepen dee.
 ID 3755584 | DE: Viele Rückenprobleme lassen sich auf eine schlechte Sitzhaltung zurückführen. | FY: Fööl rüeğprobleemen lóótent sük up 'n släecht sithollen t'rüeğfören.
 ID 5499596 | DE: Infolge dass er immer hungerte und erschöpft war, starb der Hund letzten Endes. | FY: Döör dat häi altiid smacht'de un keput was, stüürv däi hund lesserhand.
+ID 5805774 | DE: Wenn Sie nur noch eine Woche zu leben hätten, womit verbrächten Sie dann Ihre Zeit? | FY: Doo Jii bloot noch 'n wêek t' leeven haarent, wor mit ferbrochent Jii dan Jau tiid?
