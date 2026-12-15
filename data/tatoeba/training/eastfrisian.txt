@@ -217,7 +217,7 @@ Duu letst as of duu 't läip drok hest.
 Duu süğst häil gaud uut.
 Säi säint häil gaud uut.
 Duu süğst häil bläik uut.
-Duu büst häil bläik in ' t gesiecht.
+Duu büst häil bläik in 't gesiecht.
 Duu letst läip bläik.
 Jii lóótent läip bläik.
 Duu hest 'n feeler móókt.
@@ -4101,7 +4101,7 @@ Wenner hebbent Jii dat läest móól wiinachten mäinsóóm mit Jau häiel femii
 Wenner hest duu dat läest móól wiinachten mäinsóóm mit diin häiel femiilje firt?
 Doo man 'n wunnermôoj drööm het, wil man d'r häil näit uut upwóóken.
 Dor hen góónt wii doch altiid. Lóót us insent föör 't ofwesseln 'n fransk restaaurant upsöyken!
-Wii bemaient us upstünds, däi n'rmóóel service möögelkst gaau weerheer t' stellen .
+Wii bemaient us upstünds, däi n'rmóóel service möögelkst gaau weerheer t' stellen.
 Unkel Tom is däi brör fan miin mauder, un unkel Johannes is däi brör fan miin fóóder.
 Tom is däi leevend bewiis d'r föör, dat man kiin kopke bruukt, um erfolğriik t' weesen.
 Tom haar in d' läest tiid soo fööl t' daun, häi wäit näit, wor hum däi kop staajt.
@@ -6702,7 +6702,7 @@ Dat is beeter sük tiid t' lóóten, as sük t' hóósten un feelers t' móóken
 Dat spöölt föör mii kiin ruel, of ik d'r geld mit ferdäinen dau of näit.
 Dat het mii häilundal näit ferraskert, dat Tom sük kiin afkóót laisten kun.
 Up anfang was 't näit äinfach föör mii, mit miin näej umfeld klor t' koomen.
-In wetteksten wordent fóók stur woorden un uutdrükken bruukt.
+In wetteksten wordent fóók stuer woorden un uutdrükken bruukt.
 In Alaskó kan man natürfenoomeenen as dat poolaarlücht säin, ne?
 Doo Jii kiin däil fan 't löesen bünt, bünt Jii 'n däil fan dat probleem.
 Doo duu âals betwiivelst, betwiivel t'minst ook diin twiivels.
@@ -7562,7 +7562,7 @@ Dit bauk, ins' 'n bestseller, word't näit meer nóódrükt.
 Dit fluğtsoiğ is kumpóóbel, 40 persoonen t'móól t' beföördern.
 Däi dingen bünt meer soo, as säi nuu bünt, as säi 't oojt t'fööer west hebbent.
 Säi ferkleddent sük as fiskers un flüğt'dent in 'n boot.
-Säi erbaaudent höör riik in Peruu fööer ruuğweğ fiifhunnert joer.
+Säi erbaaudent höör riik in Peru fööer ruuğweğ fiifhunnert joer.
 Disser lütje letters kan man bloot unner d' lûup leesen.
 Disser lütje letters kan man bloot mit 'n fergrooternsglas leesen.
 Disser skêer kan fan links- as ook rechtshanners gaud anwend't worden.
@@ -7872,7 +7872,7 @@ Nóó 'n lâang skäel heb ik höör ennelk oovertüüğt, campen t' góón.
 Doo ik däi dööer diechtmóókt haar, ful mii in, dat ik däi slöödel fergeeten haar.
 Nóó dat, wat säi säegent, kan däi jung d'r häil gaud singen.
 Bii 'n sülvern hochtiid firt man 25 joer äecht.
-'N näej team wur grünt, um an dat bootrönnen däil t' neemen.
+'N näj team wur grünt, um an dat bootrönnen däil t' neemen.
 'N gâaud seiman wannelt gaau mit seeker treeden an boord.
 Äien fan miin früen söcht wel, däi Fransk kan.
 "Deest duu mii 'n tâas kofje hóólen?" - "Häil geern, miin läief!"
