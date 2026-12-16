@@ -39,7 +39,7 @@ Woosoo daajst duu näit anhollen.
 Woosoo daajst duu näit aarbaiden?
 Woosoo daunt Jii näit aarbaiden?
 Woosoo daunt jii näit aarbaiden?
-Woosoo is Taum soo upreeğt?
+Woosoo is Tom soo upreeğt?
 Woosoo löpt Tom?
 Woosoo het Tom dat soo drok?
 Woosoo is d'r kiin äien?
@@ -49,9 +49,9 @@ Woosoo is Tom d'r näit?
 Woosoo ful däi wóól up Tom?
 Woosoo het Taum bruelt?
 Woosoo was dat lüstiğ?
-Wat wurst duu fürt?
-Wat wurdent jii fürt?
-Wat wurdent jii fürt?
+Woosoo wurst duu fürt?
+Woosoo wurdent Jii fürt?
+Woosoo wurdent jii fürt?
 Woosoo hest duu d'r west?
 Sal Tom Marió tuutjen?
 Sal häi dat oojt móóken?
@@ -588,9 +588,9 @@ Säeğ höör wiider, wat ik dii säeğt heb!
 Fertel us fan diin femiilje!
 Bedankt, dat duu d'r büst.
 Bedankt, dat duu koomen büst, Tom.
-Bedankt dat duu Tom hulpen hest!
-Bedankt dat jii Tom hulpen hebbent!
-Bedankt dat Jii Tom hulpen hebben!
+Bedankt, dat duu Tom hulpen hest!
+Bedankt, dat jii Tom hulpen hebbent!
+Bedankt, dat Jii Tom hulpen hebben!
 Bedankt dat duu mii nöyğt hest!
 Bedankt, dat duu f'rbiikoomen büst!
 Bedankt föör dat geskenk.
@@ -771,7 +771,7 @@ Dat antrekken bestun baidsiidiğ.
 Dat baby löpt noch näit.
 Dat baby bruukt siin mauder.
 Dat baby dee siin mund oopen.
-Dat pupke sleep däip un fast.
+Dat baby sleep däip un fast.
 Miin nâak daajt mii seer.
 Nuu büst duu an d' tsuğ.
 Däi kloek het noch näit lüd't.
@@ -2363,7 +2363,7 @@ Soo dróó as ik an 'n räecht filmkameró koom, fang ik an, wiideos up t' neeme
 'N t'sóómenhang tüsken däi persöönelkkaid un däi blaudgruep is wäitenskuppelk noch näit beweesen worden.
 'N t'sóómenhang tüsken däi persöönelkkaid un däi blaudgruep wur wäitenskuppelk noch näit beweesen.
 'N t'sóómenhang tüsken däi persöönelkkaid un däi blaudgruep is wäitenskuppelk noch näit beweesen.
-"He wat wult duu daun?" - "Wel fermoorden." - "Hest duu s' noch âal?"
+"Bitte wat wult duu daun?" - "Wel fermoorden." - "Hest duu s' noch âal?"
 "Willent Jii bii us middağ eeten?" - "Geern. Man bloot doo 't kiin mâajt móókt."
 Jii hebbent dat recht, 'n afkóót t' kunsultäären, eer wii Jau befróógent.
 Ik haar mii däi râajs sporen kunt, doo duu mii äinfach säeğt haarst, dat ik fandóóeğ näit hir t' weesen bruuk.
@@ -3542,7 +3542,7 @@ Soo dróó dat anfung t' reegen, wur Tom gewoer, dat häi siin reegenskiirm in h
 Âal kinner, wor ik mit upwuesen bün, kunnent al fööer 't inskaulen swemmen.
 Albóónien trad in d' pril 2009 däi NATO bii un wur in d' junii 2014 'n EU-biitreedenskandidóót.
 "Wassent Jii al móól in New York?" "Jóó, ik was d'r wat móólen."
-"Maut ik dat móóken?" - "Duu maust näit, man 't was beeter."
+"Maut ik dat móóken?" - "Duu maust näit, man dat was beeter."
 Duu sust 'n woordenbauk t'róóed trekken, doo duu dat bedüüden fan 'n woord näit wäist.
 Haarst duu up d' móóndağ tiid, f'rbii t' koomen un mii bii 't umstellen fan miin klewäär t' helpen?
 Neement Jii dit medikóment doch móól 'n poer dóóeğ un säint Jii, of 't wirkt.
@@ -4350,7 +4350,7 @@ Tom reep Marió an un frooğ höör, of säi lüst haar, mit hum in 't kiino t' 
 Tom löövt, dat dat regäären fersöcht, däi worhaid oover buuteneerdjers gehäim t' hollen.
 Tom was, nóódeem häi wat joren in d' Wall Street aarbaid't haar, häilundal desillusjoonäärt.
 Tom un siin afkóót hebbent däi gerichtssóól net fööer 'n poer menüüten ferlóóten.
-Tom un Marió seedent, 't was höör ne'ğeliik, of wii höör helpent.
+Tom un Marió seedent, dat was höör ne'ğeliik, of wii höör helpent.
 Um bliidskup in 't gehäil t' erforen, maut man hum mit wel däilen.
 Ik heb mii undslooten, up däi fier t' góón, man ik fraaj mii d'r näit up.
 Dat bauk beskeftiğt sük hoovdsóókelk mit däi uutwirkens fan dat passiifsmooken.
@@ -4373,7 +4373,7 @@ Däi ooveräinkumst was 'n kumpromislöesen fan däi bâajd regäärens.
 Däi x-âas ferlöpt horisontóól, däi y-âas wertikóól.
 Dat generóólfergóódern fan däi Feräint Nóósjoonen besloot däi wóópenstielstandsresolusjoon.
 Dat was näit dat êerst móól, dat Tom um haaueräj uut d' knâajp smeeten wur.
-Däi man dor günt is däi echtgóó fan däi frâau, däi mii Fransk biibrengt.
+Däi man d'r günt is däi echtgenoot fan däi frâau, däi mii Fransk biibrengt.
 Um dat säi sülst kiin kinner haarent, beslootent s', 'n wicht t' adoptäären.
 Säi erkende däi bröske as däien weer, däi säi fööer 'n poer móónd ferlooren haar.
 Säi söch in höör taaske nóó d' huusslöödel, man kun hum näit finnen.
@@ -5116,7 +5116,7 @@ Tom köf 'n poer in Skiinó móókt moskitonetten föör siin früen.
 Tom köf 'n bladje un las 't up d' weğ nóó d' aarbaid in d' tsuğ.
 Tom stelde däi sülviğ fróóeğ weer un weer, man kreeğ noojt 'n antern.
 Tom beed'de siin fründin um fergeeven d'r föör, dat häi höör boorsdağ fergeeten haar.
-Tom het Marió as 't let't noch altiid näit mitdäilt, dat häi dat näit t' daun beofsichtiğt.
+Tom het Marió anskiinend noch altiid näit mitdäilt, dat häi dat näit t' daun beofsichtiğt.
 Tom un Marió fungent an, sük t' unnerhollen, knap dat säi bâajd däi kóómer betreeden haarent.
 Tom fulbroch, wor wii fan löövdent, dat häi dat t' fulbrengen näit kumpóóbel was.
 Nóó miin wäiten is däi kûul up disser stee däipst.
@@ -5639,7 +5639,7 @@ Mäinent Jii näit, dat däi kliimóanlóóeğ hir t' hooğ instelt is?
 Wult duu 't nuu taugeeven - nóó âal däi tiid, däi wii d'r in inwestäärt hebbent?
 Löövst duu wies, dat Tom mit däi geböörnissen niks t' daun haar?
 Hest duu wust, dat dat gerücht umgaajt, jii bâajd wassent t'sóómen?
-Hest duu wust, dat 't in d' Parkstróóet frauer insent 'n Skiinêes gaf?
+Hest duu wust, dat dat in d' Parkstróóet frauer móól 'n Skiinêes gaf?
 Haarent wii wat in Fransk up, wat bit mörn dóón weesen maut?
 Ferdeegensferbünnissen bünt 'n essensjäel däil fan d' düütsk seekerhaidspolitik.
 Kinner wiisent bii 't leeren 'n lütje frusttulerans.
@@ -8319,7 +8319,7 @@ Ik haar geern däi billiğst kóómer, däi Jii hebbent, föör fäär nachten.
 Ik skreev âals, wat ik inkoopen wul, up 'n stük pepier.
 Ik bliiv läiver in huus, as in däi hiets up buuten t' góón.
 Ik dau mii fróógen, woosoo fannóómiddağ soo fööl lüü in d' park wassent.
-Bii sük wêer góó ik näit in buuten doo ik 't näit maut.
+Bii soo 'n wêer góó ik näit up buuten doo ik 't näit maut.
 Ik heb disser gitâar fööer drei wêek bii 't pokern in Boston wunnen.
 Ik dee geern uutfinnen, woo ik miin Facebook-kunto leskern kan.
 Ik bün mit höör góón, um höör döör Nagasaki t' fören.
@@ -8418,9 +8418,9 @@ Fergeet näit, mörn as êerst disser bräif of t' stüren!
 Wult duu uutgóón of in huus bliiven? Mii is bâajds recht.
 Holst duu dat föör 'n gâaud idee, diin hund mit tóóvelresten t' fauern?
 Mäinst duu, dat 't 'n gâaud idee is, diin hund mit tóóvelofgefallen t' fauern?
-Mäinent Jii, Tom was sins, mii t' wiisen, woo dat gaajt?
-Mäinent jii, Tom was sins, mii t' wiisen, woo dat gaajt?
-Mäinst duu, Tom was sins, mii t' wiisen, woo dat gaajt?
+Mäinent jii, Tom was beräid, mii t' wiisen, woo dat gaajt?
+Mäinent jii, Tom was beräid, mii t' wiisen, woo dat gaajt?
+Mäinst duu, Tom was beräid, mii t' wiisen, woo dat gaajt?
 Wult duu wies däi rest fan diin leevend in 't gefangenis ferbrengen?
 Willent Jii wies däi rest fan Jau leevend in 't gefangenis ferbrengen?
 Wäist duu, woo fööl minsken bii däi güsterğ fluğtsoiğofstört stüürvent?
@@ -8595,7 +8595,7 @@ Tom höört geern musik, wiilst häi huusupgóóven móókt.
 Tom wus, dat dat ferkeert was, wat häi dee, man häi dee 't trotsdeem.
 Tom wus, dat däi möögelkkaid bestun, dat Marió sük ferlóótern sul.
 Tom wus, dat häi bold näit nauğ tiid haar, um dat wat nöödiğ was t' daun.
-Tom wus, dat Marió d'r worskiinelk näit tau kumpóóbel was.
+Tom wus, dat Marió d'r worskiinelk näit kumpóóbel tau was.
 Tom is näit soo 'n minsk, däi soodanniğ dingen säeğt.
 Tom is läip fiinföyliğ un kipt fut um, doo häi blaud süğt.
 Tom is däi enkeld in us femiilje, däi kiin Fransk proot't.
@@ -9108,7 +9108,7 @@ Jii haarent Tom siin gesichtsuutdrük säin must, doo ik hum dat see.
 Duu haarst Tom siin gesichtsuutdrük säin must, doo ik hum dat see.
 Duu haarst âal döören ofsluuten of t'minst diechtmóóken sult.
 Duu haarst âal döören ofsluuten of t'minst diechtmóóken sult.
-Man maut aldóóeğ 'n mannel eeten; d'r kriğt man 'n gaud gedechtnis fan.
+Man maut elker dağ 'n mannel eeten; d'r kriğt man 'n gaud gedechtnis fan.
 Duu seest, Tom was dül, man häi het up mii häil näit soo 'n indrük móókt.
 Duu haarst Tom wies säegen sult, dat häi näit koomen bruukt haar.
 Man maut recht gaud in föörm weesen, um ses etóózjen umhooğ t' loopen.
@@ -9336,7 +9336,7 @@ Tom un Marió hebbent min geld; düs góónt säi selden eeten.
 Tom un Mary kooment näit mitnanner uut. Säi hebbent niks mäin.
 Tom un Marió haarent bâajd kiin óónen, wor Johannes fan proot'de.
 Tom un Marió gaffent höör ferlooven höör femiiljen bekent.
-Näit alleniğ Tom un ik bünt d'r näit tau kumpóóbel.
+Näit alleniğ Tom un ik bünt d'r näit kumpóóbel tau.
 Tom gestun, dat häi altiid sturiğkaiden d'r mit het, sük nóómen t' maarken.
 Tom betóólt elker móónd wat meer geld up siin sporkunto in.
 Tom beskülliğde Marió, hum siin geld stoolen t' hebben, man säi bestreed dat.
@@ -10053,7 +10053,7 @@ Tom nam sük däi grooterder appel un gaf däi lütjerder an Marió.
 Tom see, häi dee hoopen, dat Marió mörn d'r tau koomen sul.
 Tom löesde däi situóósjoon sünner anwenden fan gewalt.
 Tom traaude nóó 't skäiden fan siin dâard frâau näjs siin êerst.
-Tom traaude näjs siin êerst frâau, nóódeem häi sük fan däi dâard skäiden lóóten haar.
+Tom traaude siin êerst frâau fan näjs, nóódeem häi sük fan däi dâard skäiden lóóten haar.
 Tom hool noch 'n anner dokument fandağ un lee 't up d' tóóvel.
 Tom beloovde, fan nuu of an f'rsichtiger t' weesen.
 Tom wul worskiinelk bloot in huus bliiven un slóópen góón.
@@ -10215,7 +10215,7 @@ Dat probleem is, dat Tom näit teegen Mary sitten wil.
 Dat probleem liğt in Tom siin skier ferhannelnsunwiel.
 Dat befolken fan New York is lütjerder as dat fan Tokyo.
 Dat befolken fan Skiinó het al 1,3 miljaarden ooverskreeden.
-Däi skendaarms döörsöchent Tom siin kóómer, man funnent niks.
+Däi politsai döörsöch Tom siin kóómer, man fun niks.
 Däi politsai fun 'n lîik, däi näit wiid fan hir an 't strand spöylt worden was.
 Däi politsai kan Tom eerst in 't ferhöör neemen, doo siin afkóót hir is.
 Däi politsai kan Tom näit eerder ferhöören, bit siin afkóót hir is.
@@ -10473,7 +10473,7 @@ Ik dee geern Jau bräifmaarkensóómeln säin.
 Ik dee geern jau bräifmaarkensóómeln säin.
 Ik dee geern diin bräifmaarkensóómeln säin.
 Woo kwam Tom bloot up däi gedâank, Marió mus dat näit?
-Of Tom 't wal föör unklauk hul, dat t' daun?
+Of Tom dat wal föör unklauk hul, dat t' daun?
 Ik fróóğ mii, of Tom oojt in erweegen trukken het, sük 'n lütjerder wóógen tau t' läegen.
 Jau fründ sal ik näit weesen, soo lâang Jii mii up disser wîis behanneln daunt.
 Soo lâang jii mii soo behanneln daunt, sal ik näit jau fründin weesen.
