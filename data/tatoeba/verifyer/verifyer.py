@@ -581,6 +581,10 @@ def run_translation_check(tsv_path, log_path, error_path):
         try:
             # Index-based loop so [b] can jump back to earlier sentences.
             current_index = start_index
+            # IDs handled in this session, most recent last. [b] walks this
+            # stack so it returns to the sentence actually shown last, not
+            # just the highest verified index before the current position.
+            handled_history = []
             while current_index < total_rows:
                 current_id = rows[current_index][0]
 
@@ -642,14 +646,24 @@ def run_translation_check(tsv_path, log_path, error_path):
                         continue
 
                     if user_input == 'b':
-                        # Jump to the most recently handled sentence (by position)
-                        # and undo its stored result, so it can be reviewed again.
-                        earlier = [rid for rid in verified_ids
-                                   if id_to_index.get(rid, -1) < current_index]
-                        if not earlier:
+                        # Jump to the most recently handled sentence and undo
+                        # its stored result, so it can be reviewed again.
+                        target_id = None
+                        while handled_history:
+                            candidate = handled_history.pop()
+                            if candidate in id_to_index:
+                                target_id = candidate
+                                break
+                        if target_id is None:
+                            # Nothing handled in this session yet: fall back to
+                            # the last verified sentence before this position.
+                            earlier = [rid for rid in verified_ids
+                                       if id_to_index.get(rid, -1) < current_index]
+                            if earlier:
+                                target_id = max(earlier, key=lambda rid: id_to_index.get(rid, -1))
+                        if target_id is None:
                             print("No earlier sentence to go back to.\n")
                             continue
-                        target_id = max(earlier, key=lambda rid: id_to_index.get(rid, -1))
                         undo_verified_index(log_path, error_path, verified_ids, target_id)
                         print(f"\nStatus: Back to ID {target_id}. "
                               f"Its previous result was undone.\n")
@@ -659,6 +673,7 @@ def run_translation_check(tsv_path, log_path, error_path):
                     if user_input == 'y':
                         append_verified_id(log_path, current_id)
                         verified_ids.add(current_id)
+                        handled_history.append(current_id)
                         print("Status: Verified.\n")
                         current_index += 1
                         break
@@ -672,6 +687,7 @@ def run_translation_check(tsv_path, log_path, error_path):
                                     f"ID {current_id} | DE: {de_text} | FY: {frs_text}")
                         append_verified_id(log_path, current_id)
                         verified_ids.add(current_id)
+                        handled_history.append(current_id)
                         print(f"Status: Sent to {error_path}\n")
                         current_index += 1
                         break
