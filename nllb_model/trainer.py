@@ -100,7 +100,9 @@ def main():
         num_train_epochs=args.epochs, learning_rate=args.learning_rate,
         lr_scheduler_type=args.scheduler, warmup_steps=warmup_steps, weight_decay=0.05,
         bf16=torch.cuda.is_available() and torch.cuda.is_bf16_supported(),
-        logging_steps=100, dataloader_num_workers=4, dataloader_pin_memory=torch.cuda.is_available(),
+        # Keep Trainer logs local even when the cluster has W&B installed.
+        report_to="none", logging_steps=100,
+        dataloader_num_workers=4, dataloader_pin_memory=torch.cuda.is_available(),
         optim="adamw_torch_fused" if torch.cuda.is_available() else "adamw_torch",
         save_total_limit=None if args.export_epochs else 3, load_best_model_at_end=True,
         metric_for_best_model="eval_loss", greater_is_better=False,
