@@ -13,6 +13,7 @@ from tqdm import tqdm
 from transformers import AutoModelForSeq2SeqLM, AutoTokenizer, DataCollatorForSeq2Seq
 
 from data_split import default_validation_path
+from tokenizer_compat import load_tokenizer
 from dataset_creator import (
     NLLBTranslationDataset, load_parallel_pairs, make_lang_pairs,
     FRS_LANG, DEU_LANG, add_frs_lang, MAX_LENGTH,
@@ -44,9 +45,10 @@ def main():
         from upload_model import fingerprint
         export = fingerprint(Path(args.model_path))
     revision = {"revision": args.revision} if args.revision else {}
-    tokenizer = AutoTokenizer.from_pretrained(args.model_path, **revision)
+    tokenizer = load_tokenizer(AutoTokenizer, args.model_path, **revision)
     dtype = torch.bfloat16 if device == "cuda" and torch.cuda.is_bf16_supported() else torch.float32
-    model = AutoModelForSeq2SeqLM.from_pretrained(args.model_path, dtype=dtype, **revision)
+    dtype_key = "torch_dtype" if version("transformers").startswith("4.") else "dtype"
+    model = AutoModelForSeq2SeqLM.from_pretrained(args.model_path, **{dtype_key: dtype}, **revision)
     loaded_revision = getattr(model.config, "_commit_hash", None)
     if args.revision and loaded_revision and args.revision != loaded_revision:
         raise ValueError(f"Loaded revision {loaded_revision} differs from requested {args.revision}")

@@ -15,6 +15,7 @@ from transformers import (
 )
 
 from check_training_env import require_safe_torch_load
+from tokenizer_compat import load_tokenizer
 from data_split import default_validation_path
 from dataset_creator import add_frs_lang, get_dataset, FRS_LANG
 
@@ -68,7 +69,7 @@ def main():
     require_safe_torch_load()
     set_seed(args.seed)
     print(f"Loading {args.initial_model}...")
-    tokenizer = AutoTokenizer.from_pretrained(args.initial_model)
+    tokenizer = load_tokenizer(AutoTokenizer, args.initial_model)
     model = AutoModelForSeq2SeqLM.from_pretrained(args.initial_model)
     # Existing East Frisian checkpoints already contain a learned language row.
     if FRS_LANG in tokenizer.get_vocab():
