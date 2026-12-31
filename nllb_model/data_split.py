@@ -13,6 +13,11 @@ import unicodedata
 from itertools import zip_longest
 from pathlib import Path
 
+if __package__:
+    from .tatoeba_alignment import english_target
+else:
+    from tatoeba_alignment import english_target
+
 VERSION = "purged-multilingual-v4"
 MIN_OVERLAP_TOKENS = 8
 
@@ -77,7 +82,8 @@ def prepare_split(path, val_size=1000, tatoeba_path=None, db_eng_path=None,
                 fields = line.split("\t", 2)
                 if len(fields) == 3 and fields[0].strip():
                     english_by_german.setdefault(fields[1], fields[0])
-            rows.extend((english_by_german[r[0]], r[1], "eng_Latn", "frs_Latn", "tatoeba_en_current", r[5])
+            rows.extend((english_by_german[r[0]], english_target(english_by_german[r[0]], r[0], r[1]),
+                         "eng_Latn", "frs_Latn", "tatoeba_en_current", r[5])
                         for r in list(rows) if r[4] == "tatoeba_de" and r[0] in english_by_german)
     external = []
     if external_path is not None:

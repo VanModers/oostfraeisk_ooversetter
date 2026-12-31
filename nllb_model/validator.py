@@ -23,6 +23,9 @@ def parse_args():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model-path", default=os.environ.get("NLLB_OUTPUT_DIR", "./nllb_frs_model"))
     parser.add_argument("--model-label", default=None)
+    parser.add_argument("--revision", help="Pin tokenizer and weights to the same Hub revision.")
+    parser.add_argument("--fingerprint-export", action="store_true",
+                        help="Bind a publication report to the local inference files.")
     parser.add_argument("--validation-path", default=default_validation_path())
     parser.add_argument("--results-path", default="validation_results.txt")
     parser.add_argument("--predictions-path", help="Save all sources, references, predictions and evaluation metadata as JSON.")
@@ -37,9 +40,16 @@ def main():
     args = parse_args()
     device = "cuda" if torch.cuda.is_available() else "cpu"
     print(f"Device: {device}; model: {args.model_path}; benchmark: {args.validation_path}")
-    tokenizer = AutoTokenizer.from_pretrained(args.model_path)
+    if args.fingerprint_export:
+        from upload_model import fingerprint
+        export = fingerprint(Path(args.model_path))
+    revision = {"revision": args.revision} if args.revision else {}
+    tokenizer = AutoTokenizer.from_pretrained(args.model_path, **revision)
     dtype = torch.bfloat16 if device == "cuda" and torch.cuda.is_bf16_supported() else torch.float32
-    model = AutoModelForSeq2SeqLM.from_pretrained(args.model_path, dtype=dtype)
+    model = AutoModelForSeq2SeqLM.from_pretrained(args.model_path, dtype=dtype, **revision)
+    loaded_revision = getattr(model.config, "_commit_hash", None)
+    if args.revision and loaded_revision and args.revision != loaded_revision:
+        raise ValueError(f"Loaded revision {loaded_revision} differs from requested {args.revision}")
     add_frs_lang(tokenizer)
     model.to(device)
     model.eval()
@@ -51,7 +61,7 @@ def main():
     collator = DataCollatorForSeq2Seq(tokenizer, model=model)
     report = {
         "arguments": vars(args), "dtype": str(dtype),
-        "model_revision": getattr(model.config, "_commit_hash", None),
+        "model_revision": loaded_revision or args.revision,
         "versions": {name: version(name) for name in ("torch", "transformers", "sacrebleu")},
         "benchmark_sha256": {name: hashlib.sha256(
             (Path(args.validation_path) / name).read_bytes().replace(b"\r\n", b"\n")
@@ -114,6 +124,8 @@ def main():
         for prediction, (_, reference) in list(zip(predictions, directed_pairs))[:3]:
             print(f"Pred: {prediction}\nRef: {reference}\n")
     if args.predictions_path:
+        if args.fingerprint_export:
+            report["export_sha256"] = export
         destination = Path(args.predictions_path)
         destination.parent.mkdir(parents=True, exist_ok=True)
         destination.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

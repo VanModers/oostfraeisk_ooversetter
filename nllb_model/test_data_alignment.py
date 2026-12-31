@@ -15,6 +15,17 @@ SPEC.loader.exec_module(generator)
 
 
 class AlignmentTests(unittest.TestCase):
+    def test_concatenation_preserves_first_and_odd_final_pair(self):
+        pairs = [("First.", "Een."), ("Second.", "Twee."), ("Last.", "Lest.")]
+        self.assertEqual(list(generator.combine_pairs(pairs)),
+                         [("First. Second.", "Een. Twee."), ("Last.", "Lest.")])
+        self.assertEqual(list(generator.combine_pairs([])), [])
+
+    def test_long_sentence_splitting_rejects_unaligned_segments(self):
+        with patch.object(generator, "MAX_TEXT_LENGTH", 5):
+            with self.assertRaisesRegex(ValueError, "unequal sentence counts"):
+                generator.split_sentences("One sentence.", "Two sentences. Another one.")
+
     def test_evaluation_overlap_inside_paragraph_on_either_side(self):
         evaluation = (["Held out."], ["Reserved translation."])
         self.assertTrue(generator.overlaps_evaluation("Before. Held out. After.", "Other.", evaluation))

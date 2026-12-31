@@ -14,6 +14,7 @@ Usage:
 """
 
 import sqlite3
+import sys
 import random
 from itertools import zip_longest
 from pathlib import Path
@@ -29,6 +30,8 @@ TEXT_ABBREVIATIONS  = {"bzw"}
 # ── Paths ───────────────────────────────────────────────────────────────────
 SCRIPT_DIR   = Path(__file__).parent
 REPO_DIR     = SCRIPT_DIR.parent
+sys.path.insert(0, str(REPO_DIR / "nllb_model"))
+from tatoeba_alignment import english_target
 DB_PATH      = SCRIPT_DIR / "dictionary" / "WFDOT.db"
 TEXT_SOURCES = (SCRIPT_DIR / "tatoeba" / "training", SCRIPT_DIR / "additional")
 OUT_GER      = SCRIPT_DIR / "german.txt"
@@ -236,7 +239,8 @@ def regenerate_tatoeba_english(directory):
                 english_by_german.setdefault(fields[1], fields[0])
     training = directory / "training"
     pairs = load_text_pairs(training)
-    english_pairs = [(english_by_german[g], f) for g, f in pairs if g in english_by_german and f.strip()]
+    english_pairs = [(english_by_german[g], english_target(english_by_german[g], g, f))
+                     for g, f in pairs if g in english_by_german and f.strip()]
     with ((training / "english_tatoeba.txt").open("w", encoding="utf-8") as english,
           (training / "eastfrisian_tatoeba.txt").open("w", encoding="utf-8") as frisian):
         for e, f in english_pairs:

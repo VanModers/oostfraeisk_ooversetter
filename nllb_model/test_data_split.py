@@ -24,17 +24,33 @@ class SplitTests(unittest.TestCase):
                       row("A different held out sentence.", "Second"),
                       row("Prefix. A long protected sentence. A different held out sentence. Suffix.", "Third"),
                       row("No shared content at all.", "Fourth")]
-        self.assertEqual(overlapping_rows(candidates, held), {0, 1, 2})
+        self.assertEqual(overlapping_rows(candidates, held, min_overlap_tokens=1), {0, 1, 2})
 
     def test_token_boundaries_and_language_separation(self):
         held = [row("an", "unique")]
         self.assertEqual(overlapping_rows([row("another", "different"),
                                           row("an", "other", "eng_Latn")], held), set())
 
-    def test_short_phrases_shared_by_two_different_concatenations(self):
+    def test_short_common_phrases_do_not_exclude_unrelated_paragraphs(self):
         held = [row("Hi. Protected ending.", "Reserved target")]
         candidates = [row("Hi. Different ending.", "Other target")]
-        self.assertEqual(overlapping_rows(candidates, held), {0})
+        self.assertEqual(overlapping_rows(candidates, held), set())
+
+    def test_substantial_passages_are_protected_in_both_containment_directions(self):
+        protected = "These eight distinctive words form a protected sentence here."
+        held = [row(protected + " Another ending.", "Reserved target")]
+        candidates = [row(protected + " Some different ending.", "First"),
+                      row(protected, "Second"),
+                      row("Prefix. " + held[0][0] + " Suffix.", "Third"),
+                      row("No shared content at all.", "Fourth")]
+        self.assertEqual(overlapping_rows(candidates, held), {0, 1, 2})
+
+    def test_dictionary_words_numbers_and_short_fragments_are_not_leakage(self):
+        held = [row("aus", "an"), row("Number 1. Extra text.", "bii. man ook.")]
+        candidates = [row("Ein Haus aus Holz.", "He is an de deur."),
+                      row("Number 1. Different context.", "Ik staa bii de boom."),
+                      row("AUS!", "Exact short duplicate")]
+        self.assertEqual(overlapping_rows(candidates, held), {2})
 
     def test_split_preserves_empty_examples_and_removes_duplicates_and_overlap(self):
         rows = [row(f"source{i}", f"target{i}", line=i + 1) for i in range(20)]
@@ -69,6 +85,31 @@ class SplitTests(unittest.TestCase):
             self.assertIn(("Hello", "Moin", "eng_Latn", "frs_Latn", "additional_en", 1), train)
             self.assertEqual(len(validation), 3)
 
+    def test_synthetic_is_train_only_deduplicated_and_preserves_real_validation(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "german.txt").write_text("\n".join(f"source{i}" for i in range(20)), encoding="utf-8")
+            (root / "eastfrisian.txt").write_text("\n".join(f"target{i}" for i in range(20)), encoding="utf-8")
+            baseline, heldout, _ = prepare_split(root, val_size=3)
+            folder = root / "synthetic"
+            folder.mkdir()
+            german = ["brand new input", "brand new input", baseline[0][0], heldout[0][0], "fresh sourceword", "new human source", ""]
+            frisian = ["a wholly fresh target", "a wholly fresh target", baseline[0][1], "arbitrary target", heldout[1][1], baseline[0][1], ""]
+            for name, texts in (("german.txt", german), ("eastfrisian.txt", frisian)):
+                (folder / name).write_text("\n".join(texts) + "\n", encoding="utf-8")
+            train, validation, manifest = prepare_split(root, val_size=3, synthetic_path=folder)
+            self.assertEqual(validation, heldout)
+            self.assertEqual(train[:len(baseline)], baseline)
+            self.assertEqual(len(train), len(baseline) + 2)
+            self.assertEqual(train[-1][4], "synthetic")
+            self.assertEqual(manifest["synthetic"]["train"], 2)
+            self.assertFalse(overlapping_rows(train, validation))
+            self.assertEqual(manifest["counts"]["excluded"], {
+                "synthetic_duplicate": 2, "synthetic_heldout_overlap": 2, "synthetic_blank": 1})
+            (folder / "eastfrisian.txt").write_text("one line\n", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "Parallel length mismatch"):
+                prepare_split(root, val_size=3, synthetic_path=folder)
+
     def test_dataset_uses_purged_split_and_writes_manifest_before_reversing(self):
         from dataset_creator import get_dataset
 
@@ -87,6 +128,45 @@ class SplitTests(unittest.TestCase):
             self.assertEqual(len(dataset["train"]), 34)
             self.assertEqual(manifest["counts"]["validation"], 3)
             self.assertEqual(len(manifest["input_sha256"]), 2)
+
+    def test_new_tatoeba_loads_without_regeneration_with_current_english_reference(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "german.txt").write_text("\n".join(f"source{i}" for i in range(20)), encoding="utf-8")
+            (root / "eastfrisian.txt").write_text("\n".join(f"target{i}" for i in range(20)), encoding="utf-8")
+            baseline_train, baseline_val, _ = prepare_split(root, val_size=3)
+            tatoeba = root / "tatoeba" / "training"
+            tatoeba.mkdir(parents=True)
+            (tatoeba / "english_tatoeba.txt").write_text("Old English\n", encoding="utf-8")
+            (tatoeba / "eastfrisian_tatoeba.txt").write_text("Old Frisian\n", encoding="utf-8")
+            (tatoeba / "german.txt").write_text("New German\n", encoding="utf-8")
+            (tatoeba / "eastfrisian.txt").write_text("New Frisian\n", encoding="utf-8")
+            (tatoeba.parent / "reference.tsv").write_text("New English\tNew German\tattribution\n", encoding="utf-8")
+            train, validation, _ = prepare_split(root, val_size=3, tatoeba_path=tatoeba)
+            self.assertEqual(baseline_val, validation)
+            self.assertIn(row("New German", "New Frisian", corpus="tatoeba_de"), train)
+            self.assertIn(row("New English", "New Frisian", language="eng_Latn", corpus="tatoeba_en_current"), train)
+
+    def test_synthetic_is_expanded_in_both_directions(self):
+        from dataset_creator import get_dataset
+
+        class Tokenizer:
+            def __call__(self, text, text_target, **kwargs):
+                return {"input_ids": [text, self.src_lang], "labels": [text_target, self.tgt_lang]}
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "german.txt").write_text("\n".join(f"source{i}" for i in range(20)), encoding="utf-8")
+            (root / "eastfrisian.txt").write_text("\n".join(f"target{i}" for i in range(20)), encoding="utf-8")
+            synthetic = root / "synthetic"
+            synthetic.mkdir()
+            (synthetic / "german.txt").write_text("Generated German\n", encoding="utf-8")
+            (synthetic / "eastfrisian.txt").write_text("Original Frisian\n", encoding="utf-8")
+            dataset = get_dataset(root, Tokenizer(), val_size=3, synthetic_path=synthetic)
+            train = dataset["train"]
+            self.assertEqual(len(train), 36)
+            self.assertEqual(train[-2]["input_ids"], ["Generated German", "deu_Latn"])
+            self.assertEqual(train[-1]["input_ids"], ["Original Frisian", "frs_Latn"])
 
 
 if __name__ == "__main__":
