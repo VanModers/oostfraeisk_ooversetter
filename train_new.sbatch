@@ -2,7 +2,7 @@
 #SBATCH --job-name=nllb_frs
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
-#SBATCH --gres=gpu:1
+#SBATCH --gres=gpu:A100:1
 #SBATCH --cpus-per-task=4
 #SBATCH --mem=64G
 #SBATCH --partition=aihg.p
@@ -48,7 +48,7 @@ evaluate=(python nllb_model/validator.py --validation-path "$benchmark" --result
 "${evaluate[@]}" --model-path "$repo" --revision "$revision" --predictions-path "$run/baseline.json"
 
 python nllb_model/trainer.py --output-dir "$run/model" --checkpoint-dir "$run/checkpoints" \
-    --validation-path "$benchmark" --batch-size 32 --gradient-accumulation-steps 2
+    --validation-path "$benchmark" --batch-size 16 --gradient-accumulation-steps 4
 
 "${evaluate[@]}" --model-path "$run/model" --fingerprint-export --predictions-path "$run/candidate.json"
 python nllb_model/upload_model.py "$run" "$@"
